@@ -1,0 +1,64 @@
+h1
+{
+    font-family: Arial;
+    font-size:36px;
+    font-style: bold;
+    color: blue;
+    background-color: antiquewhite;
+    text-align: center;
+    letter-spacing: 3pt;
+}
+
+body
+{
+  background:#009dff;
+
+
+  background: url(fon.jpg)
+  no-repeat center;
+  background-size:100% 100%;
+}
+
+p
+{
+    width: 800px;
+    font-family: Arial;
+    font-size: 14pt;
+    font-style: italic;
+    color: #339966;
+    background-color: antiquewhite;
+    text-align: justify;
+    text-indent: 12pt;
+}
+img
+{
+    width: 800px;px;
+    height: 800px;px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+}
+a
+{  
+   display:inline-block;  
+   height:40px;
+   width:150px;  
+   font-family:impact;
+   font-size:14pt;
+   letter-spacing:3px;
+   background:#7e8b8b;
+   color:#ffdd00;
+   text-decoration:none;
+   text-align:center;
+}
+a:hover
+{
+   background:#325373;
+   color:#cc0000;
+}
+
+.main{
+    width: 800px;
+
+    margin: auto;
+}
